@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local runtime state & databases
+*.sqlite
+*.sqlite-*
+*.db
+.runs/
+
+# Build & dependency artifacts
+node_modules/
+target/
+dist/
+.venv/
+__pycache__/
+
+# OS & logs
+.DS_Store
+*.log
